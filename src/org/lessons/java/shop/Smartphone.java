@@ -46,6 +46,8 @@ public class Smartphone extends Prodotto {
 
     // #endregion
 
+    // #region OVERRIDES
+
     @Override
     public String toString() {
 
@@ -86,5 +88,7 @@ public class Smartphone extends Prodotto {
         }
 
     }
+
+    // #endregion
 
 }

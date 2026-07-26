@@ -61,6 +61,8 @@ public class Cuffia extends Prodotto {
 
     // #endregion
 
+    // #region OVERRIDES
+
     @Override
     public String toString() {
 
@@ -101,4 +103,6 @@ public class Cuffia extends Prodotto {
         }
 
     }
+
+    // #endregion
 }

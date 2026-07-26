@@ -123,6 +123,29 @@ public class Prodotto {
 
     }
 
+    public BigDecimal getDiscountPrice(boolean hasFidelityCard) {
+
+        if (hasFidelityCard) {
+
+            // System.out.println("CARTA FEDELTA: " + hasFidelityCard);
+
+            BigDecimal discountPrice;
+
+            BigDecimal ivaPrice = this.getIvaPrice();
+
+            discountPrice = ivaPrice.subtract(ivaPrice.multiply(new BigDecimal(2).divide(new BigDecimal(100))))
+                    .setScale(2,
+                            RoundingMode.DOWN);
+
+            return discountPrice;
+        } else {
+
+            return this.getIvaPrice();
+
+        }
+
+    }
+
     // #endregion
 
     // #region IVA
@@ -147,28 +170,5 @@ public class Prodotto {
     }
 
     // #endregion
-
-    public BigDecimal getDiscountPrice(boolean hasFidelityCard) {
-
-        if (hasFidelityCard) {
-
-            // System.out.println("CARTA FEDELTA: " + hasFidelityCard);
-
-            BigDecimal discountPrice;
-
-            BigDecimal ivaPrice = this.getIvaPrice();
-
-            discountPrice = ivaPrice.subtract(ivaPrice.multiply(new BigDecimal(2).divide(new BigDecimal(100))))
-                    .setScale(2,
-                            RoundingMode.DOWN);
-
-            return discountPrice;
-        } else {
-
-            return this.getIvaPrice();
-
-        }
-
-    }
 
 }

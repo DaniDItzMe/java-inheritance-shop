@@ -63,6 +63,8 @@ public class Televisore extends Prodotto {
 
     // #endregion
 
+    // #region OVERRIDES
+
     @Override
     public String toString() {
 
@@ -103,5 +105,7 @@ public class Televisore extends Prodotto {
         }
 
     }
+
+    // #endregion
 
 }

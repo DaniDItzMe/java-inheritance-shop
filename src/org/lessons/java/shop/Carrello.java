@@ -7,6 +7,8 @@ public class Carrello {
 
     private static Prodotto[] cart = new Prodotto[0];
 
+    // #region MAIN
+
     public static void main(String[] args) {
 
         Scanner sc = new Scanner(System.in);
@@ -133,7 +135,13 @@ public class Carrello {
             }
         } while (userChoice != 3);
 
+        sc.close();
+
     }
+
+    // #endregion
+
+    // #region CART_METHODS
 
     private static void addToCart(Prodotto product) {
 
@@ -174,5 +182,7 @@ public class Carrello {
         System.out.println("\n");
 
     }
+
+    // #endregion
 
 }
